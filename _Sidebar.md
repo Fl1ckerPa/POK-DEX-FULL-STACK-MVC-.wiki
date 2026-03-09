@@ -1,20 +1,32 @@
+---
+
+<div align="center">
+
+### 📘 Documentação do Projeto
+
+🚀 Desenvolvido com foco em **qualidade, organização e boas práticas**
+
+</div>
+
 ## 📘 Documentação
 
-- 🏠 [Home](Home)  
+- 🏠 [Home](../../wiki)  
   Página principal da documentação.
 
-- ⚙️ [Setup](Setup)  
+- ⚙️ [Setup](../../wiki/Setup)  
   Como configurar o ambiente.
 
-- 🧪 [Testes](Testes)  
+- 🧪 [Testes](../../wiki/Testes)  
   Estratégia de testes e QA.
 
-- 📦 [Estrutura](Estrutura)  
+- 📦 [Estrutura](../../wiki/Estrutura)  
   Organização do projeto.
 
 ---
 
 ## 🤝 Comunidade
 
-- 🤝 [Contribuição](Contribuicao)
-- 🐞 [Issues](https://github.com/seuusuario/seuprojeto/issues)
+- 🤝 [Contribuição](../../wiki/Contribuicao)
+- 🐞 [Issues](../../issues)
+
+---
