@@ -11,5 +11,10 @@ Docs & Tests: Pastas dedicadas à documentação técnica (API.md, SETUP.md) e �
 
 Arquivos de Raiz: Na base do projeto, encontram-se arquivos essenciais de configuração como .gitignore, README.md, package.json e o arquivo de containerização docker-compose.yml.
 
+### backend/      → API Node.js seguindo padrão MVC
+### frontend/     → Interface web do sistema
+### database/     → Scripts SQL e migrations
+### docs/         → Documentação técnica
+### tests/        → Testes automatizados
 
 <img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/79f77591-d93b-4c09-8adf-d06277e44abf" />
