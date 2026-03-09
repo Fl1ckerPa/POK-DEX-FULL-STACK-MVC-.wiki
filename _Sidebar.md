@@ -27,6 +27,6 @@
 ## 🤝 Comunidade
 
 - 🤝 [Contribuição](../../wiki/Contribuicao)
-- 🐞 [Issues](../../issues)
+- 🐞 [Issues](https://github.com/Fl1ckerPa/POK-DEX-FULL-STACK-MVC-/issues)
 
 ---
