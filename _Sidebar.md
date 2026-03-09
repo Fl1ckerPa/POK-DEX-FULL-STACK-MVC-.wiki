@@ -10,23 +10,23 @@
 
 ## 📘 Documentação
 
-- 🏠 [Home](../../wiki)  
+- 🏠 [Home](Home)  
   Página principal da documentação.
 
-- ⚙️ [Setup](../../wiki/Setup)  
+- ⚙️ [Setup](Setup)  
   Como configurar o ambiente.
 
-- 🧪 [Testes](../../wiki/Testes)  
+- 🧪 [Testes](Testes)  
   Estratégia de testes e QA.
 
-- 📦 [Estrutura](../../wiki/Estrutura)  
+- 📦 [Estrutura](Estrutura)  
   Organização do projeto.
 
 ---
 
 ## 🤝 Comunidade
 
-- 🤝 [Contribuição](../../wiki/Contribuicao)
+- 🤝 [Contribuição](Contribuição)
 - 🐞 [Issues](https://github.com/Fl1ckerPa/POK-DEX-FULL-STACK-MVC-/issues)
 
 ---
