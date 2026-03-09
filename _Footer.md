@@ -8,9 +8,9 @@
 
 | Navegação | |
 |-----------|---|
-| 🏠 Home | ⚙️ Setup |
-| 🧪 Testes | 📦 Estrutura |
-| 🤝 Contribuição | 🐞 Issues |
+| [🏠 Home](Home) | [⚙️ Setup](Setup) |
+| [🧪 Testes](Testes) | [📦 Estrutura](Estrutura) |
+| [🤝 Contribuição](Contribuição) | [🐞 Issues](Issues) |
 
 ---
 
