@@ -1,22 +1,19 @@
 ---
 
-## 🧪 Qualidade do Projeto
+<div align="center">
 
-Este projeto segue boas práticas de qualidade de software.
+### 📘 Documentação do Projeto
 
-✔ Testes manuais  
-✔ Testes automatizados  
-✔ Revisão de código  
-✔ Controle de bugs via Issues  
+🚀 Desenvolvido com foco em **qualidade, organização e boas práticas**
 
----
-
-## 📊 Recursos
-
-- [📋 Casos de Teste](Casos-de-Teste)
-- [🐞 Bugs Reportados](Bugs)
-- [⚙️ Ambiente de Teste](Ambiente-de-Teste)
+| Navegação | |
+|-----------|---|
+| 🏠 Home | ⚙️ Setup |
+| 🧪 Testes | 📦 Estrutura |
+| 🤝 Contribuição | 🐞 Issues |
 
 ---
 
-🔎 Documentação mantida por entusiastas de QA
+💙 Projeto open source no GitHub
+
+</div>
