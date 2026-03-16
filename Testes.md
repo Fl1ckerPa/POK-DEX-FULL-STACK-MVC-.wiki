@@ -1,4 +1,4 @@
-### Guia: Como Executar os Testes Automatizados
+### Guia: Como Executar os Testes Automatizados _**(BACKEND)**_
 Este guia descreve o processo para executar a suíte de testes automatizados do backend do projeto. Os testes foram construídos com Jest e Supertest para validar a funcionalidade da API, garantindo que as rotas, controllers e serviços operem como esperado.
 ###  1. Pré-requisitos
 Antes de executar os testes, certifique-se de que você possui:
